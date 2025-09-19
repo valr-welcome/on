@@ -1,121 +1,361 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lustres Gênesis</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-    .hero {
-      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=1600&q=80');
-      background-size: cover;
-      background-position: center;
-      color: #fff;
-      text-align: center;
-      padding: 120px 20px;
-    }
-    .hero h1 {
-      font-size: 3rem;
-      font-weight: bold;
-    }
-    .hero p {
-      font-size: 1.2rem;
-      margin-top: 15px;
-    }
-    .icon-box i {
-      font-size: 2.5rem;
-      color: #f8c146;
-      margin-bottom: 10px;
-    }
-    footer {
-      background: #111;
-      color: #ccc;
-      padding: 20px 0;
-      text-align: center;
-      font-size: 0.9rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valr Softcut - Loja Esportiva</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #198754;
+            --accent-color: #fd7e14;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0;
+            color: white;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .product-card {
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .highlight-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        
+        .brand-color {
+            color: var(--primary-color);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .footer {
+            background-color: #f8f9fa;
+            padding: 40px 0;
+        }
+        
+        .social-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--primary-color);
+        }
+    </style>
 </head>
 <body>
-
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#">Lustres Gênesis</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section class="hero d-flex flex-column justify-content-center align-items-center">
-    <h1>Iluminando Ambientes com Elegância</h1>
-    <p>Soluções em lustres e iluminação para transformar seus espaços.</p>
-    <a href="#contato" class="btn btn-warning btn-lg mt-4">Fale Conosco</a>
-  </section>
-
-  <!-- Sobre -->
-  <section id="sobre" class="py-5">
-    <div class="container text-center">
-      <h2 class="fw-bold mb-4">Quem Somos</h2>
-      <p class="lead">A <strong>Lustres Gênesis Indústria e Comércio LTDA</strong> atua no mercado de iluminação oferecendo produtos de alta qualidade, design sofisticado e tecnologia moderna para residências, empresas e espaços comerciais.</p>
-    </div>
-  </section>
-
-  <!-- Produtos/Serviços -->
-  <section id="produtos" class="py-5 bg-light">
-    <div class="container">
-      <h2 class="fw-bold text-center mb-5">Nossos Diferenciais</h2>
-      <div class="row g-4">
-        <div class="col-md-4 text-center icon-box">
-          <i class="fas fa-lightbulb"></i>
-          <h5 class="fw-bold mt-3">Design Exclusivo</h5>
-          <p>Lustres que unem elegância, sofisticação e funcionalidade para qualquer ambiente.</p>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-lightning-charge-fill brand-color"></i> Valr Softcut
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destaques">Destaques</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-outline-primary btn-sm" href="#"><i class="bi bi-box-arrow-in-right"></i> Valr Login</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-        <div class="col-md-4 text-center icon-box">
-          <i class="fas fa-industry"></i>
-          <h5 class="fw-bold mt-3">Qualidade Industrial</h5>
-          <p>Produção com materiais de alto padrão e processos modernos de fabricação.</p>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section mt-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Bem-vindo à Valr Softcut</h1>
+            <p class="lead">Sua loja especializada em artigos esportivos de alta qualidade</p>
+            <p class="h5 mb-4">Equipamentos que elevam seu desempenho e estilo</p>
+            <a href="#produtos" class="btn btn-primary btn-lg me-2">Ver Produtos</a>
+            <a href="#destaques" class="btn btn-outline-light btn-lg">Nossos Destaques</a>
         </div>
-        <div class="col-md-4 text-center icon-box">
-          <i class="fas fa-headset"></i>
-          <h5 class="fw-bold mt-3">Atendimento Personalizado</h5>
-          <p>Equipe especializada pronta para atender clientes e parceiros com excelência.</p>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-truck feature-icon"></i>
+                    <h3>Entrega Rápida</h3>
+                    <p>Entregamos em todo o Brasil com rapidez e segurança.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-arrow-repeat feature-icon"></i>
+                    <h3>Trocas Fáceis</h3>
+                    <p>Problema com seu produto? Realizamos trocas sem complicação.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-shield-check feature-icon"></i>
+                    <h3>Compra Segura</h3>
+                    <p>Seus dados e pagamento protegidos em todas as etapas.</p>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contato -->
-  <section id="contato" class="py-5">
-    <div class="container text-center">
-      <h2 class="fw-bold mb-4">Entre em Contato</h2>
-      <p class="mb-4">Quer saber mais sobre nossos produtos? Entre em contato com nossa equipe.</p>
-      <p><i class="fas fa-phone"></i> (11) 0000-0000</p>
-      <p><i class="fas fa-envelope"></i> contato@lustresgenesis.com.br</p>
-      <p><i class="fas fa-map-marker-alt"></i> Endereço da Fábrica - Cidade/Estado</p>
-    </div>
-  </section>
+    <!-- Products Section -->
+    <section id="produtos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Nossos Produtos</h2>
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <span class="highlight-badge badge bg-danger">Oferta</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Tênis Esportivo">
+                        <div class="card-body">
+                            <h5 class="card-title">Tênis de Corrida Premium</h5>
+                            <p class="card-text">Tênis desenvolvido para máximo desempenho e conforto durante suas corridas.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 text-primary">R$ 299,90</span>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1589985270826-4b7fe135a9c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Camiseta Esportiva">
+                        <div class="card-body">
+                            <h5 class="card-title">Camiseta Dry Fit</h5>
+                            <p class="card-text">Tecnologia que mantém você seco e confortável durante os exercícios.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 text-primary">R$ 89,90</span>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1590239926044-4131f5d3c923?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Suplementos">
+                        <div class="card-body">
+                            <h5 class="card-title">Kit Suplementos</h5>
+                            <p class="card-text">Combinação perfeita de suplementos para potencializar seus resultados.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 text-primary">R$ 199,90</span>
+                                <a href="#" class="btn btn-primary">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-primary">Ver Todos os Produtos</a>
+            </div>
+        </div>
+    </section>
 
-  <!-- Rodapé -->
-  <footer>
-    <div class="container">
-      <p>Copyright © Lustres Gênesis Indústria e Comércio LTDA - 04.918.431/0001-92 - 2025. Todos os direitos reservados.</p>
-    </div>
-  </footer>
+    <!-- Highlights Section -->
+    <section id="destaques" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nossos Destaques</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-phone feature-icon text-info"></i>
+                            <h3 class="card-title">Valr App</h3>
+                            <p class="card-text">Baixe nosso aplicativo e tenha acesso a ofertas exclusivas, acompanhamento de pedidos e muito mais.</p>
+                            <a href="#" class="btn btn-outline-info mt-3">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-person-circle feature-icon text-warning"></i>
+                            <h3 class="card-title">Valr Login</h3>
+                            <p class="card-text">Acesse sua conta para gerenciar pedidos, favoritos e informações pessoais de forma segura.</p>
+                            <a href="#" class="btn btn-outline-warning mt-3">Fazer Login</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-laptop feature-icon text-success"></i>
+                            <h3 class="card-title">Valr Plataforma</h3>
+                            <p class="card-text">Nossa plataforma completa para acompanhar seu progresso e conectar-se com outros atletas.</p>
+                            <a href="#" class="btn btn-outline-success mt-3">Acessar Plataforma</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- About Section -->
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Sobre a Valr Softcut</h2>
+                    <p>Há mais de 2 anos no mercado, a Valr Softcut tem como missão fornecer os melhores produtos esportivos para atletas de todos os níveis.</p>
+                    <p>Nossa empresa nasceu da paixão por esportes e do desejo de ajudar pessoas a alcançarem seus objetivos com equipamentos de qualidade.</p>
+                    <ul class="list-unstyled">
+                        <li><strong>Razão Social:</strong> Bgf Suprimentos Plasticos LTDA</li>
+                        <li><strong>CNPJ:</strong> 51.190.883/0001-80</li>
+                        <li><strong>Inscrição Estadual SP:</strong> 121.852.381.111</li>
+                        <li><strong>Data de Abertura:</strong> 26/06/2023</li>
+                        <li><strong>Porte:</strong> Empresa de Pequeno Porte</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="img-fluid rounded" alt="Nossa Loja">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Entre em Contato</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Informações de Contato</h5>
+                            <p><i class="bi bi-geo-alt-fill me-2"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+                            <p><i class="bi bi-telephone-fill me-2"></i> (11) 3456-7890</p>
+                            <p><i class="bi bi-envelope-fill me-2"></i> contato@valrsoftcut.com.br</p>
+                            <hr>
+                            <h6>Horário de Funcionamento</h6>
+                            <p>Segunda a Sexta: 9h às 18h</p>
+                            <p>Sábado: 9h às 13h</p>
+                            <div class="mt-4">
+                                <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                                <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+                                <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Valr Softcut</h5>
+                    <p>Sua loja especializada em artigos esportivos de alta qualidade.</p>
+                    <p>CNPJ: 51.190.883/0001-80</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="text-decoration-none text-dark">Início</a></li>
+                        <li><a href="#produtos" class="text-decoration-none text-dark">Produtos</a></li>
+                        <li><a href="#destaques" class="text-decoration-none text-dark">Destaques</a></li>
+                        <li><a href="#sobre" class="text-decoration-none text-dark">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Suporte</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-dark">Perguntas Frequentes</a></li>
+                        <li><a href="#" class="text-decoration-none text-dark">Política de Entrega</a></li>
+                        <li><a href="#" class="text-decoration-none text-dark">Trocas e Devoluções</a></li>
+                        <li><a href="#" class="text-decoration-none text-dark">Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Newsletter</h5>
+                    <p>Inscreva-se para receber nossas promoções</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Seu e-mail">
+                        <button class="btn btn-primary" type="button">Inscrever</button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2023 Valr Softcut - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
